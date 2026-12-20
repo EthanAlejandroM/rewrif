@@ -258,3 +258,6 @@ Desktop.ini
 
 # --- Archivos temporales de Word abiertos ---
 ~$*
+
+# --- Archivos de planeación ---
+.planeacion/
