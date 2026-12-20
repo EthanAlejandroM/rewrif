@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880">
+<rect width="1440" height="880" fill="#fafafa"/>
+<text x="30" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Rewrif · Wireframe 1: Inicio</text>
+<text x="1410" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="end" xml:space="preserve">Baja fidelidad · v0.1 · Sprint 0</text>
+<text x="30" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#6b7280" text-anchor="start" xml:space="preserve">Escritorio (≥ 1024 px)</text>
+<rect x="30" y="70" width="1000" height="780" rx="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<line x1="30" y1="102" x2="1030" y2="102" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="50" cy="86" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="66" cy="86" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="82" cy="86" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="330" y="77" width="400" height="19" rx="9" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1.5"/>
+<text x="530" y="91" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">rewrif.app</text>
+<text x="1075" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#6b7280" text-anchor="start" xml:space="preserve">Celular (375 px)</text>
+<rect x="1075" y="70" width="340" height="780" rx="28" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="1205.0" y="80" width="80" height="8" rx="4" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="60" y="120" width="22" height="22" rx="4" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="90" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Rewrif</text>
+<text x="1000" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end" xml:space="preserve">Cómo funciona       Normas APA 7</text>
+<line x1="30" y1="160" x2="1030" y2="160" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="530" y="217" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">Tu documento en formato APA 7, en segundos</text>
+<text x="530" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Sube un .docx o .pdf y descarga un .docx listo para entregar.</text>
+<rect x="230" y="280" width="600" height="192" rx="12" fill="#f3f4f6" stroke="#374151" stroke-width="1.5" stroke-dasharray="8 6"/>
+<circle cx="530" cy="322" r="20" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+<line x1="530" y1="331" x2="530" y2="313" stroke="#374151" stroke-width="2"/>
+<line x1="523" y1="320" x2="530" y2="313" stroke="#374151" stroke-width="2"/>
+<line x1="537" y1="320" x2="530" y2="313" stroke="#374151" stroke-width="2"/>
+<text x="530" y="372" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">Arrastra tu archivo aquí</text>
+<text x="530" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">o</text>
+<rect x="445" y="410" width="170" height="38" rx="8" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<text x="530.0" y="433.6666666666667" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#374151" text-anchor="middle" xml:space="preserve">Seleccionar archivo</text>
+<text x="530" y="495" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">.docx o .pdf  ·  máximo 10 MB</text>
+<text x="230" y="534" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Tipo de trabajo</text>
+<circle cx="238" cy="557" r="7" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="252" y="562" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">Estudiante</text>
+<circle cx="348" cy="557" r="7" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="362" y="562" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">Profesional</text>
+<text x="550" y="534" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Fuente</text>
+<rect x="550" y="542" width="280" height="32" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="562" y="563" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">Times New Roman 12</text>
+<text x="816" y="563" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end" xml:space="preserve">▾</text>
+<rect x="230" y="594" width="600" height="40" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="246" y="619" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2937" text-anchor="start" xml:space="preserve">▸  Datos de la portada (opcional)</text>
+<rect x="230" y="652" width="600" height="48" rx="8" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="530.0" y="681.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">Formatear documento</text>
+<rect x="230" y="716" width="600" height="38" rx="6" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1.5"/>
+<text x="530" y="740" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="middle" xml:space="preserve">🔒  Tu documento no se guarda: se procesa y se borra al terminar.</text>
+<line x1="30" y1="792" x2="1030" y2="792" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="530" y="818" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan text-decoration="underline">Código fuente (AGPL-3.0)</tspan>   ·   Privacidad   ·   Seguridad</text>
+<circle cx="860" cy="290" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="860" y="294.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">1</text>
+<circle cx="860" cy="550" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="860" y="554.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">2</text>
+<circle cx="860" cy="614" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="860" y="618.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">3</text>
+<circle cx="860" cy="676" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="860" y="680.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">4</text>
+<circle cx="860" cy="735" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="860" y="739.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">5</text>
+<circle cx="350" cy="814" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="350" y="818.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="1105" y="114" width="20" height="20" rx="4" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="1132" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Rewrif</text>
+<line x1="1360" y1="117" x2="1378" y2="117" stroke="#374151" stroke-width="2"/>
+<line x1="1360" y1="124" x2="1378" y2="124" stroke="#374151" stroke-width="2"/>
+<line x1="1360" y1="131" x2="1378" y2="131" stroke="#374151" stroke-width="2"/>
+<line x1="1090" y1="148" x2="1400" y2="148" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1245" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">Tu documento en APA 7,</text>
+<text x="1245" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">en segundos</text>
+<text x="1245" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Sube un .docx o .pdf y descarga</text>
+<text x="1245" y="251" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">un .docx listo para entregar.</text>
+<rect x="1100" y="268" width="290" height="140" rx="12" fill="#f3f4f6" stroke="#374151" stroke-width="1.5" stroke-dasharray="8 6"/>
+<circle cx="1245" cy="305" r="17" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+<line x1="1245" y1="314" x2="1245" y2="296" stroke="#374151" stroke-width="2"/>
+<line x1="1238" y1="303" x2="1245" y2="296" stroke="#374151" stroke-width="2"/>
+<line x1="1252" y1="303" x2="1245" y2="296" stroke="#374151" stroke-width="2"/>
+<text x="1245" y="345" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">Toca para elegir tu archivo</text>
+<rect x="1165" y="358" width="160" height="34" rx="8" fill="#ffffff" stroke="#374151" stroke-width="1.5"/>
+<text x="1245.0" y="379.3333333333333" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#374151" text-anchor="middle" xml:space="preserve">Seleccionar archivo</text>
+<text x="1245" y="426" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">.docx o .pdf  ·  máximo 10 MB</text>
+<text x="1100" y="454" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Tipo de trabajo</text>
+<circle cx="1107" cy="475" r="6" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="1120" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">Estudiante</text>
+<circle cx="1220" cy="475" r="6" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1233" y="480" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">Profesional</text>
+<text x="1100" y="508" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Fuente</text>
+<rect x="1100" y="515" width="290" height="32" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1112" y="536" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">Times New Roman 12</text>
+<text x="1378" y="536" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="end" xml:space="preserve">▾</text>
+<rect x="1100" y="559" width="290" height="38" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1112" y="583" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1f2937" text-anchor="start" xml:space="preserve">▸  Datos de la portada (opcional)</text>
+<rect x="1100" y="610" width="290" height="46" rx="8" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="1245.0" y="637.6666666666666" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">Formatear documento</text>
+<rect x="1100" y="670" width="290" height="50" rx="6" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1.5"/>
+<text x="1245" y="691" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="middle" xml:space="preserve">🔒  Tu documento no se guarda:</text>
+<text x="1245" y="709" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="middle" xml:space="preserve">se procesa y se borra al terminar.</text>
+<line x1="1090" y1="750" x2="1400" y2="750" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1245" y="772" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve" text-decoration="underline">Código fuente (AGPL-3.0)</text>
+<text x="1245" y="790" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Privacidad   ·   Seguridad</text>
+</svg>
