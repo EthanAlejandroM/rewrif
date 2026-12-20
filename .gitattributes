@@ -1,0 +1,15 @@
+# Normaliza los finales de línea: en el repositorio siempre LF.
+# Evita diffs "fantasma" entre Windows (CRLF) y Linux/servidores (LF).
+* text=auto eol=lf
+
+# Scripts de Windows sí necesitan CRLF
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# Archivos binarios: Git no debe intentar modificarlos ni compararlos como texto
+*.docx binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.ico  binary
