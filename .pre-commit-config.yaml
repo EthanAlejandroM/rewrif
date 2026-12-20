@@ -1,0 +1,49 @@
+# Hooks de Git gestionados con pre-commit (https://pre-commit.com).
+# Se ejecutan automáticamente en cada commit una vez que corres:
+#   pip install pre-commit
+#   pre-commit install
+# Ver CONTRIBUTING.md.
+#
+# El escaneo de secretos con gitleaks se hace en GitHub Actions (CI), no aquí:
+# instalarlo como hook local obliga a compilar Go en cada equipo y tarda varios minutos.
+
+default_install_hook_types: [pre-commit, commit-msg]
+
+repos:
+  # Revisiones generales de archivos
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace          # espacios sobrantes al final de línea
+        args: [--markdown-linebreak-ext=md]
+      - id: end-of-file-fixer            # una línea en blanco al final de cada archivo
+      - id: check-yaml                   # YAML válido (workflows, configuración)
+      - id: check-json
+      - id: check-toml
+      - id: check-merge-conflict         # marcas <<<<<<< olvidadas
+      - id: check-case-conflict          # nombres que chocan en Windows/macOS
+      - id: check-added-large-files      # evita subir archivos pesados por error
+        args: [--maxkb=1024]
+      - id: detect-private-key           # llaves privadas (SSH, TLS)
+      - id: no-commit-to-branch          # nunca commits directos en main
+        args: [--branch, main]
+
+  # Mensajes de commit con formato Conventional Commits
+  - repo: https://github.com/compilerla/conventional-pre-commit
+    rev: v4.5.0
+    hooks:
+      - id: conventional-pre-commit
+        stages: [commit-msg]
+        args: [feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert]
+
+  # Reglas propias del proyecto
+  - repo: local
+    hooks:
+      # Equivale a "subject-case" de commitlint: rechaza "Feat: ..." y "feat: Agregar ...".
+      # Se permiten los mensajes automáticos de Git que empiezan con "Merge" o "Revert".
+      - id: commit-msg-minusculas
+        name: tipo y descripción del commit en minúscula
+        language: pygrep
+        entry: '\A(?!Merge |Revert )(?:[A-ZÁÉÍÓÚÑ]|[a-z]+(?:\([^)]*\))?!?: [A-ZÁÉÍÓÚÑ])'
+        args: [--multiline]
+        stages: [commit-msg]
