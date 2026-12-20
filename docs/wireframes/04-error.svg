@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880">
+<rect width="1440" height="880" fill="#fafafa"/>
+<text x="30" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Rewrif · Wireframe 4: Error</text>
+<text x="1410" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="end" xml:space="preserve">Baja fidelidad · v0.1 · Sprint 0</text>
+<text x="30" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#6b7280" text-anchor="start" xml:space="preserve">Escritorio (≥ 1024 px)</text>
+<rect x="30" y="70" width="1000" height="780" rx="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<line x1="30" y1="102" x2="1030" y2="102" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="50" cy="86" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="66" cy="86" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="82" cy="86" r="5" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="330" y="77" width="400" height="19" rx="9" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1.5"/>
+<text x="530" y="91" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">rewrif.app</text>
+<text x="1075" y="60" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#6b7280" text-anchor="start" xml:space="preserve">Celular (375 px)</text>
+<rect x="1075" y="70" width="340" height="780" rx="28" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+<rect x="1205.0" y="80" width="80" height="8" rx="4" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="60" y="120" width="22" height="22" rx="4" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="90" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Rewrif</text>
+<text x="1000" y="137" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="end" xml:space="preserve">Cómo funciona       Normas APA 7</text>
+<line x1="30" y1="160" x2="1030" y2="160" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="280" y="192" width="500" height="420" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="530" cy="242" r="26" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="530" y="251.88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28.6" font-weight="bold" fill="#374151" text-anchor="middle" xml:space="preserve">!</text>
+<text x="530" y="302" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">No pudimos procesar tu archivo</text>
+<text x="530" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Tu PDF parece escaneado: solo contiene imágenes, sin texto.</text>
+<rect x="320" y="352" width="420" height="118" rx="8" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1.5"/>
+<text x="338" y="378" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Cómo solucionarlo</text>
+<text x="338" y="405" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">•  Si tienes el archivo original, súbelo en .docx.</text>
+<text x="338" y="429" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">•  Exporta el PDF desde Word, sin escanearlo.</text>
+<text x="338" y="453" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">•  Por ahora no aceptamos PDF escaneados.</text>
+<rect x="320" y="490" width="420" height="46" rx="8" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="530.0" y="518.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">Intentar con otro archivo</text>
+<text x="530" y="572" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Tu archivo fue descartado y no se guardó.</text>
+<rect x="160" y="632" width="740" height="150" rx="8" fill="#fff5f7" stroke="#d6336c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="180" y="658" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#d6336c" text-anchor="start" xml:space="preserve">Nota de diseño · Variantes del mensaje (mismo diseño, distinto texto)</text>
+<text x="180" y="686" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start" xml:space="preserve">El archivo supera el límite de 10 MB.</text>
+<text x="530" y="686" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">→  Usa un archivo más pequeño o divídelo.</text>
+<text x="180" y="709" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start" xml:space="preserve">Tipo de archivo no permitido.</text>
+<text x="530" y="709" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">→  Solo aceptamos archivos .docx y .pdf.</text>
+<text x="180" y="732" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start" xml:space="preserve">El documento está protegido con contraseña.</text>
+<text x="530" y="732" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">→  Quita la contraseña y vuelve a subirlo.</text>
+<text x="180" y="755" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1f2937" text-anchor="start" xml:space="preserve">Demasiadas solicitudes.</text>
+<text x="530" y="755" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">→  Espera un minuto e inténtalo de nuevo.</text>
+<line x1="30" y1="802" x2="1030" y2="802" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="530" y="828" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" xml:space="preserve"><tspan text-decoration="underline">Código fuente (AGPL-3.0)</tspan>   ·   Privacidad   ·   Seguridad</text>
+<circle cx="805" cy="326" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="805" y="330.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">1</text>
+<circle cx="805" cy="374" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="805" y="378.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">2</text>
+<circle cx="805" cy="513" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="805" y="517.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">3</text>
+<circle cx="925" cy="654" r="11" fill="#d6336c" stroke="#d6336c" stroke-width="1.5"/>
+<text x="925" y="658.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="1105" y="114" width="20" height="20" rx="4" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="1132" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Rewrif</text>
+<line x1="1360" y1="117" x2="1378" y2="117" stroke="#374151" stroke-width="2"/>
+<line x1="1360" y1="124" x2="1378" y2="124" stroke="#374151" stroke-width="2"/>
+<line x1="1360" y1="131" x2="1378" y2="131" stroke="#374151" stroke-width="2"/>
+<line x1="1090" y1="148" x2="1400" y2="148" stroke="#9ca3af" stroke-width="1.5"/>
+<circle cx="1245" cy="200" r="22" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+<text x="1245" y="208.36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24.200000000000003" font-weight="bold" fill="#374151" text-anchor="middle" xml:space="preserve">!</text>
+<text x="1245" y="255" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">No pudimos procesar</text>
+<text x="1245" y="278" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle" xml:space="preserve">tu archivo</text>
+<text x="1245" y="306" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Tu PDF parece escaneado: solo</text>
+<text x="1245" y="324" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">contiene imágenes, sin texto.</text>
+<rect x="1100" y="344" width="290" height="140" rx="8" fill="#f3f4f6" stroke="#f3f4f6" stroke-width="1.5"/>
+<text x="1114" y="370" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="start" xml:space="preserve">Cómo solucionarlo</text>
+<text x="1114" y="396" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">•  Si tienes el original,</text>
+<text x="1114" y="417" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">    súbelo en .docx.</text>
+<text x="1114" y="438" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">•  Exporta el PDF desde Word,</text>
+<text x="1114" y="459" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1f2937" text-anchor="start" xml:space="preserve">    sin escanearlo.</text>
+<rect x="1100" y="502" width="290" height="46" rx="8" fill="#374151" stroke="#374151" stroke-width="1.5"/>
+<text x="1245.0" y="529.6666666666666" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">Intentar con otro archivo</text>
+<text x="1245" y="578" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Tu archivo fue descartado</text>
+<text x="1245" y="594" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">y no se guardó.</text>
+<line x1="1090" y1="750" x2="1400" y2="750" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="1245" y="772" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve" text-decoration="underline">Código fuente (AGPL-3.0)</text>
+<text x="1245" y="790" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b7280" text-anchor="middle" xml:space="preserve">Privacidad   ·   Seguridad</text>
+</svg>
