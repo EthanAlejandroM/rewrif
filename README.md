@@ -55,6 +55,9 @@ Las razones de cada decisión están en [`docs/adr/`](docs/adr/).
 - **GitHub Flow:** `main` siempre estable; cada cambio en su rama y entra por Pull Request.
 - **Conventional Commits:** `feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`, `ci:`.
 - **Versionado semántico:** `MAYOR.MENOR.PARCHE`.
+- Los mensajes de commit se validan automáticamente con **pre-commit**.
+
+Las reglas completas y cómo preparar tu entorno están en [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licencia
 
