@@ -1,0 +1,366 @@
+{
+  "docx/01-ideal.docx": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-04",
+      "HU-06",
+      "HU-07"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Introducción"
+      },
+      {
+        "nivel": 1,
+        "texto": "Método"
+      },
+      {
+        "nivel": 2,
+        "texto": "Participantes"
+      },
+      {
+        "nivel": 2,
+        "texto": "Procedimiento"
+      },
+      {
+        "nivel": 1,
+        "texto": "Conclusiones"
+      }
+    ],
+    "parrafos": 5,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Benítez, C., y Duarte, L. (2017). Cuadernos de lectura compartida. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008"
+    ],
+    "ya_cumple_apa": true
+  },
+  "docx/02-formato-desordenado.docx": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-04",
+      "HU-07"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Introducción"
+      },
+      {
+        "nivel": 1,
+        "texto": "Desarrollo"
+      },
+      {
+        "nivel": 1,
+        "texto": "Cierre"
+      }
+    ],
+    "parrafos": 6,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Benítez, C., y Duarte, L. (2017). Cuadernos de lectura compartida. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008"
+    ]
+  },
+  "docx/03-cinco-niveles.docx": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-06"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Marco de trabajo"
+      },
+      {
+        "nivel": 2,
+        "texto": "Conceptos"
+      },
+      {
+        "nivel": 3,
+        "texto": "Lectura voluntaria"
+      },
+      {
+        "nivel": 4,
+        "texto": "Motivos personales"
+      },
+      {
+        "nivel": 5,
+        "texto": "Lectura antes de dormir"
+      },
+      {
+        "nivel": 5,
+        "texto": "Lectura en el transporte"
+      },
+      {
+        "nivel": 4,
+        "texto": "Motivos sociales"
+      },
+      {
+        "nivel": 3,
+        "texto": "Lectura obligatoria"
+      },
+      {
+        "nivel": 2,
+        "texto": "Instrumentos"
+      },
+      {
+        "nivel": 1,
+        "texto": "Conclusiones"
+      }
+    ],
+    "parrafos": 10,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Benítez, C., y Duarte, L. (2017). Cuadernos de lectura compartida. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008"
+    ]
+  },
+  "docx/04-titulos-sin-estilos.docx": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-06"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Introducción"
+      },
+      {
+        "nivel": 1,
+        "texto": "Método"
+      },
+      {
+        "nivel": 2,
+        "texto": "Participantes"
+      },
+      {
+        "nivel": 2,
+        "texto": "Instrumentos"
+      },
+      {
+        "nivel": 3,
+        "texto": "Registro de lectura"
+      },
+      {
+        "nivel": 1,
+        "texto": "CONCLUSIONES"
+      }
+    ],
+    "parrafos": 6,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008"
+    ],
+    "no_son_titulos": [
+      "Todas las respuestas fueron anónimas y voluntarias.",
+      "Nota: los registros incompletos no se incluyeron en el análisis."
+    ]
+  },
+  "docx/05-referencias-desordenadas.docx": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-07"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Introducción"
+      }
+    ],
+    "parrafos": 2,
+    "titulo_referencias": "Bibliografía",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Asociación Ficticia de Bibliotecas. (2021). Informe anual de préstamo de libros. https://example.com/informe-2021",
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Benítez, C. (2020a). Lectura en pantalla y lectura en papel: Una comparación en estudiantes universitarios de primer semestre. Revista Ejemplo de Lectura, 4(2), 15–31. https://doi.org/10.0000/ejemplo.004",
+      "Benítez, C. (2020b). Tiempo de lectura y rendimiento académico. Revista Ejemplo de Lectura, 4(3), 40–52. https://doi.org/10.0000/ejemplo.005",
+      "Benítez, C., y Duarte, L. (2017). Cuadernos de lectura compartida. Editorial Ejemplo.",
+      "De la Cruz, P. (2016). Bibliotecas pequeñas, lectores grandes. Ediciones Inventadas.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008",
+      "Ñustes, A. (2019). Guía de registros de lectura. Ediciones Inventadas.",
+      "Ortega, J., Salas, V., y Prieto, H. (2022). Leer en grupo: Efectos de los clubes de lectura en la permanencia estudiantil. Revista Ejemplo de Lectura, 6(1), 77–95. https://doi.org/10.0000/ejemplo.010",
+      "Quintero, D. (2014). El cuestionario breve de hábitos lectores. Editorial Ejemplo.",
+      "Zapata, E. (s. f.). Consejos para llevar un diario de lectura. https://example.com/diario-de-lectura"
+    ]
+  },
+  "docx/06-tabla-imagen-lista.docx": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-04"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Resultados"
+      },
+      {
+        "nivel": 2,
+        "texto": "Frecuencia de lectura"
+      },
+      {
+        "nivel": 2,
+        "texto": "Propuestas"
+      }
+    ],
+    "parrafos": 3,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008"
+    ],
+    "tablas": [
+      [
+        [
+          "Frecuencia",
+          "Participantes",
+          "Porcentaje"
+        ],
+        [
+          "Tres o más veces por semana",
+          "69",
+          "62 %"
+        ],
+        [
+          "Una o dos veces por semana",
+          "31",
+          "28 %"
+        ],
+        [
+          "Menos de una vez por semana",
+          "12",
+          "11 %"
+        ]
+      ]
+    ],
+    "imagenes": 1,
+    "lista": [
+      "Abrir una sala de lectura libre.",
+      "Crear un club de lectura por facultad.",
+      "Repetir la encuesta cada semestre."
+    ]
+  },
+  "pdf/07-simple.pdf": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-10"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Introducción"
+      },
+      {
+        "nivel": 1,
+        "texto": "Método"
+      },
+      {
+        "nivel": 2,
+        "texto": "Participantes"
+      },
+      {
+        "nivel": 2,
+        "texto": "Procedimiento"
+      },
+      {
+        "nivel": 1,
+        "texto": "Resultados"
+      },
+      {
+        "nivel": 1,
+        "texto": "Conclusiones"
+      }
+    ],
+    "parrafos": 9,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Benítez, C., y Duarte, L. (2017). Cuadernos de lectura compartida. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008"
+    ]
+  },
+  "pdf/08-dos-columnas.pdf": {
+    "resultado": "formatear",
+    "historias": [
+      "HU-10"
+    ],
+    "titulos": [
+      {
+        "nivel": 1,
+        "texto": "Introducción"
+      },
+      {
+        "nivel": 1,
+        "texto": "Método"
+      },
+      {
+        "nivel": 1,
+        "texto": "Resultados"
+      },
+      {
+        "nivel": 1,
+        "texto": "Conclusiones"
+      }
+    ],
+    "parrafos": 9,
+    "titulo_referencias": "Referencias",
+    "referencias_ordenadas": [
+      "Álvarez, M. (2019). Leer para aprender: Hábitos de estudio en el primer semestre. Editorial Ejemplo.",
+      "Benítez, C. (2018). La biblioteca como lugar de encuentro. Editorial Ejemplo.",
+      "Benítez, C. (2020a). Lectura en pantalla y lectura en papel: Una comparación en estudiantes universitarios de primer semestre. Revista Ejemplo de Lectura, 4(2), 15–31. https://doi.org/10.0000/ejemplo.004",
+      "Benítez, C., y Duarte, L. (2017). Cuadernos de lectura compartida. Editorial Ejemplo.",
+      "Noguera, T. (2015). Motivos para leer. Boletín Ejemplo de Educación, 9(1), 3–18. https://doi.org/10.0000/ejemplo.008",
+      "Ortega, J., Salas, V., y Prieto, H. (2022). Leer en grupo: Efectos de los clubes de lectura en la permanencia estudiantil. Revista Ejemplo de Lectura, 6(1), 77–95. https://doi.org/10.0000/ejemplo.010"
+    ],
+    "titulo_documento": "Hábitos de lectura en la Universidad Ejemplo",
+    "no_es_contenido": [
+      "Revista Ejemplo de Lectura, 8(1)"
+    ]
+  },
+  "pdf/09-escaneado.pdf": {
+    "resultado": "rechazar",
+    "motivo": "pdf_escaneado",
+    "historias": [
+      "HU-10"
+    ]
+  },
+  "seguridad/extension-falsa.docx": {
+    "resultado": "rechazar",
+    "motivo": "tipo_no_permitido",
+    "historias": [
+      "HU-02"
+    ],
+    "codigo_http": 415
+  },
+  "seguridad/zip-bomb.docx": {
+    "resultado": "rechazar",
+    "motivo": "compresion_excesiva",
+    "historias": [
+      "HU-02"
+    ]
+  },
+  "seguridad/xxe.docx": {
+    "resultado": "rechazar",
+    "motivo": "xml_con_dtd",
+    "historias": [
+      "HU-02"
+    ]
+  },
+  "seguridad/macros.docx": {
+    "resultado": "rechazar",
+    "motivo": "contiene_macros",
+    "historias": [
+      "HU-02"
+    ]
+  }
+}
